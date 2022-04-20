@@ -1,0 +1,27 @@
+{
+  "name": "typescript",
+  "description": "",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node init && tsc -w"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anik-hossain/typescript.git"
+  },
+  "keywords": [
+    "Typescript"
+  ],
+  "author": "Anik Hossain",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anik-hossain/typescript/issues"
+  },
+  "homepage": "https://github.com/anik-hossain/typescript#readme",
+  "devDependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
+    "typescript": "^4.6.3"
+  }
+}
